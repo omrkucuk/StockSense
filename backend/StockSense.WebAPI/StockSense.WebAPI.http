@@ -1,0 +1,6 @@
+@StockSense.WebAPI_HostAddress = http://localhost:5262
+
+GET {{StockSense.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
