@@ -107,7 +107,57 @@ npm run dev
 
 ## Ekran Görüntüleri
 
-> Dashboard, Ürünler, Stok Hareketleri ve Satın Alma Talepleri sayfalarının ekran görüntülerini buraya ekleyin.
+## Login
+
+![Login](assets/Login.png)
+
+---
+
+## Dashboard
+
+![Dashboard](assets/Dashboard.png)
+
+---
+
+## Categories
+
+![Categories](assets/Categories.png)
+![Categories Form](assets/CategoriesForm.png)
+
+---
+
+## Products
+
+![Products](assets/Products.png)
+![Products Form](assets/ProductsForm.png)
+
+---
+
+## Purchase Request
+
+![Purchase Request](assets/PurchaseRequest.png)
+![Purchase Request Form](assets/PurchaseRequestForm.png)
+
+---
+
+## Stock Movements
+
+![Stock Movements](assets/StockMovements.png)
+![Stock Movements Form](assets/StockMovementsForm.png)
+
+---
+
+## Suppliers
+
+![Suppliers](assets/Suppliers.png)
+![Suppliers Form](assets/SuppliersForm.png)
+
+---
+
+## Warehouses
+
+![Warehouses](assets/Warehouses.png)
+![Warehouses Form](assets/WarehousesForm.png)
 
 ---
 
